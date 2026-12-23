@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: forestvision-bench
+Version: 0.1.0
+Summary: Reproducible applied computer vision benchmark for aerial tree crown detection.
+License: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: ruff>=0.6; extra == "dev"
+Requires-Dist: pre-commit>=3.7; extra == "dev"
+Provides-Extra: data
+Requires-Dist: datasets>=2.20; extra == "data"
+Dynamic: license-file
